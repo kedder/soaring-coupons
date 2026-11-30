@@ -33,4 +33,4 @@ exceptiongroup = {markers="python_version < '3.11'"}
 tomli = {markers="python_version < '3.11'"}
 
 [requires]
-python_version = "3.15"
+python_version = "3.14"
