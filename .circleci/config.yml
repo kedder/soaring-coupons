@@ -49,7 +49,7 @@ jobs:
   build-complete:
     executor:
       name: python/default
-      tag: "3.15"
+      tag: "3.14"
     steps:
       - run:
           name: Complete coveralls report
@@ -63,7 +63,7 @@ workflows:
       - build-and-test:
           matrix:
             parameters:
-              python_ver: ["3.15"]
+              python_ver: ["3.14"]
       - build-complete:
           requires:
             - build-and-test
