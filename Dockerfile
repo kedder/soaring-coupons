@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM python:3.15-slim
 RUN mkdir /code
 WORKDIR /code
 RUN pip install pipenv
